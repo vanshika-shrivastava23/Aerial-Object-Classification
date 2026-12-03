@@ -3,6 +3,14 @@
 ## Project Overview
 This project uses Deep Learning and Transfer Learning to classify aerial images into two categories: **Bird** and **Drone**.
 
+
+## 🚀 Live Demo
+
+Try the application here:
+
+[Open Bird vs Drone Classifier](https://aerial-object-classification-4arm74d5ehjbwnfbqpgbex.streamlit.app/)
+
+
 The model is built using MobileNetV2 and TensorFlow/Keras. A Streamlit web application allows users to upload an image and receive a classification prediction with confidence.
 
 ## Objectives
